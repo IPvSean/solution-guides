@@ -9,7 +9,7 @@ permalink: /updates/
 </div>
 
 <!-- BEGIN:AUTO-UPDATES -->
-*Rolling window: 2026-11-01 to 2026-12-01. Regenerated weekly from git history.*
+*Rolling window: 2026-11-08 to 2026-12-08. Regenerated weekly from git history.*
 
 ### New guides
 
@@ -101,7 +101,7 @@ permalink: /updates/
 - Align Network foundational guide with 301 NetOps use cases
 - Retire three legacy KB catalog cards; add GitHub tracking notes
 
-_…and 5 more site commits in this window._
+_…and 3 more site commits in this window._
 
 <!-- END:AUTO-UPDATES -->
 
